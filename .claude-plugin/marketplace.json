@@ -1,0 +1,12 @@
+{
+  "name": "pioka-cc-personal",
+  "owner": {
+    "name": "pioka"
+  },
+  "plugins": [
+    {
+      "name": "pioka-cc-personal",
+      "source": "./"
+    }
+  ]
+}
